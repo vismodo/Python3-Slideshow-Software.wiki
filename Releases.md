@@ -57,3 +57,5 @@ for a in range(len(filename)):
 * You can change the size of the slideshow too with the slider below the slide controls!
 
 ![controls.png](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/User%20Guide%20Images/controls.png)
+
+### See [progress in version 3](https://github.com/VismayaAtreya/Python3-Slideshow-Software/projects/1?add_cards_query=is%3Aopen)
