@@ -15,7 +15,7 @@ except Exception as e:
 ```
 The `except` clause also takes in the `Exception`, as in error, and uses it as `e` in the following indented code.
 
-`showinfo` is an object we will import in line 5, which is used to give alerts. Here, it was called with the title as 'Error', and the predicate as 'e'. This is what the `showinfo` object does:
+`showinfo` is an object we will import in line 5, which is used to give alerts. Here, it was called with the title as 'Error', and the predicate as 'e'. This is an example of what the `showinfo` object does:
 
 ![alert.png](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/User%20Guide%20Images/alert.png)
 
