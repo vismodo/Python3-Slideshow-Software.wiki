@@ -1,6 +1,6 @@
 This is the documentation for [Slideshow Software.py](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/Slideshow%20Software.py), so that you can easily understand and modify what the code does. I have simplified it here so that even a person who doesn't even know all the python basics can understand. I hope it helps:
 
-## Line 1, Line 172 and Line 173
+## Line 1, Line 170 and Line 171
 
 The first line is simple and I am sure you know what it does
 
@@ -48,3 +48,15 @@ I don't want to get into too much detail about `PIL` and it's classes. `Image` a
 `showinfo` is an object of `tkinter.messagebox`, and is used to give alerts, like you saw in line [171](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/Slideshow%20Software.py#L171).
 
 ![alert.png](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/User%20Guide%20Images/alert.png)
+
+# Line 8 to 12 - The `next_sl()` function
+
+```
+    def next_sl():
+        panel.destroy()
+        slide_var.set(str(int(slide_var.get())+1))
+        open_img()
+        print(slide_var.get())
+```
+
+As you know, here we defined a new function called next_sl()
