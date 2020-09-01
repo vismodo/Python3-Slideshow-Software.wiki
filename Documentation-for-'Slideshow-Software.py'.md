@@ -20,3 +20,31 @@ The `except` clause also takes in the `Exception`, as in error, and uses it as `
 ![alert.png](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/User%20Guide%20Images/alert.png)
 
 This Python file would be show all the errors in the shell if this clause had not been used. Because of this, the code only shows errors from tkinter. Now, let us start 'trying' to import the necessary modules.
+
+# Line 2 to Line 7 - Importing the modules
+
+```
+    from tkinter import *
+    from PIL import ImageTk, Image
+    from tkinter.messagebox import showinfo
+    import os
+    import platform
+    import webbrowser as wb
+```
+
+Yes, this has to happen in the beginning of the code, but I put it under the `try:` clause so that you don't get the huge `ImportError` or `ModuleNotFoundError` in your shell. These are the modules and classes we will be using:
+
+* Everything from `tkinter` (built-in)
+* `Image` and `ImageTk` from `PIL` (Install with `pip install Pillow`)
+* `showinfo` from `tkinter.messagebox` (built-in)
+* `os` module
+* `platform` module
+* `webbrowser` module
+
+Yeah, you would surely have heard of `os`, but not the others, right? Let us start off with `tkinter`. [tkinter](https://docs.python.org/3/library/tkinter.html) is a binding to the [Tcl](https://tcl-lang.org) or Tk [GUI](https://en.wikipedia.org/wiki/Graphical_user_interface) toolkit. So, can can say that tkinter is a module that interacts with the Tcl script to create Graphical User Interfaces (GUIs), and user-friendly windows containing widgets such as labels (includes images), buttons, single line text fields, multi-line text fields, dropdown menus, sliders and much more. Tkinter is built-in for Windows, macOS and most Linux Distributions. We will be using tkinter to make the User Interface of the app, so the users can see a clean interface. You will see more about it later in the documentation.
+
+I don't want to get into too much detail about `PIL` and it's classes. `Image` and `ImageTk` together replace tkinter's `PhotoImage` class, which is used to load images. However, in both of these, you need to insert the image as a label. There will be more about PIL later.
+
+`showinfo` is an object of `tkinter.messagebox`, and is used to give alerts, like you saw in line [171](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/Slideshow%20Software.py#L171).
+
+![alert.png](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/User%20Guide%20Images/alert.png)
