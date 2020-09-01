@@ -49,7 +49,7 @@ I don't want to get into too much detail about `PIL` and it's classes. `Image` a
 
 ![alert.png](https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/master/User%20Guide%20Images/alert.png)
 
-# Line 8 to 12 - The `next_sl()` function
+# Line 9 to 13 - The `next_sl()` function
 
 ```
     def next_sl():
@@ -59,4 +59,32 @@ I don't want to get into too much detail about `PIL` and it's classes. `Image` a
         print(slide_var.get())
 ```
 
-As you know, here we defined a new function called next_sl()
+As you know, here we defined a new function called `next_sl()`
+
+In the latter part of the code, we will create a `tkinter` label called `panel`. You can permanently remove a `tkinter` widget from its parent window with the `withdraw()` object, and that is what we did to `panel` in the second line of this snippet
+
+The third line sets a `tkinter` `IntVar` named `slide_var` (we will create it later) to the string form of the integer form of the data in `slide_var` + the integer `1`
+
+The third line calls a function `open_img`, which we will define later.
+
+The last line in this snippet is for users to know the data in the tkinter `IntVar` called `slide_var`, which actually tells you which slide you are on.
+
+# Line 14 to 18 - The `prev_sl()` function
+
+```
+    def prev_sl():
+        panel.destroy()
+        slide_var.set(str(int(slide_var.get())-1))
+        open_img()
+        print(slide_var.get())
+```
+
+As you know again, here we defined a new function called `next_sl()`
+
+In the latter part of the code, we will create a `tkinter` label called `panel`. You can permanently remove a `tkinter` widget from its parent window with the `withdraw()` object, and that is what we did to `panel` in the second line of this snippet
+
+The third line sets a `tkinter` `IntVar` named `slide_var` (we will create it later) to the string form of the integer form of the data in `slide_var` + the integer `1`
+
+The third line calls a function `open_img`, which we will define later.
+
+The last line in this snippet is for users to know the data in the tkinter `IntVar` called `slide_var`, which actually tells you which slide you are on.
