@@ -88,3 +88,18 @@ The third line sets a `tkinter` `IntVar` named `slide_var` (we will create it la
 The third line calls a function `open_img`, which we will define later.
 
 The last line in this snippet is for users to know the data in the tkinter `IntVar` called `slide_var`, which actually tells you which slide you are on.
+
+# Line 20 to 27 - The `next_func()` function (Part 1)
+
+```
+    def next_func():
+        welcome.destroy()
+        root = Tk()
+        root.title('Python Presentation Software')
+        notes_frame = Tk()
+        notes_frame.title('Presenter Notes')
+        notes = scrolledtext.ScrolledText(notes_frame, font = ('Helevectical', 14))
+        notes.pack()
+```
+
+https://github.com/VismayaAtreya/Python3-Slideshow-Software/blob/60b9c2a4670339250687fe09299b4d52cad62cae/Slideshow%20Software.py#L20
